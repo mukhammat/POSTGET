@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "EsNext",
+    "module": "NodeNext",
+    "allowJs": true,
+    "allowAny": true,
+    "checkJs": true,
+    "noEmit": true,
+    "strict": true,
+    "baseUrl": "./",
+  },
+}
